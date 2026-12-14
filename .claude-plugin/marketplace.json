@@ -1,0 +1,15 @@
+{
+  "name": "chopcal",
+  "description": "ChopCal for Claude Code: calorie and macro ranges for dishes, plus your ChopCal food diary after sign-in.",
+  "owner": {
+    "name": "ChopCal",
+    "email": "support@chopcal.com"
+  },
+  "plugins": [
+    {
+      "name": "chopcal",
+      "source": "./plugins/chopcal",
+      "description": "Estimate calories and macros for a meal as ranges, read your ChopCal food diary, and save a meal to it after you confirm."
+    }
+  ]
+}

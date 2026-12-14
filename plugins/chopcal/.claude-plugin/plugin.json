@@ -1,0 +1,24 @@
+{
+  "name": "chopcal",
+  "displayName": "ChopCal",
+  "version": "0.1.0",
+  "description": "Estimate calories and macros for a meal as ranges, look up dishes in ChopCal's food table, read your ChopCal food diary, and save a meal to it after you confirm.",
+  "author": {
+    "name": "ChopCal",
+    "email": "support@chopcal.com"
+  },
+  "homepage": "https://chopcal.com/mcp-server",
+  "repository": "https://github.com/chopcal/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "chopcal",
+    "nutrition",
+    "calories",
+    "food-diary",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://chopcal.com/privacy",
+  "documentationUrl": "https://chopcal.com/mcp-server",
+  "supportUrl": "https://chopcal.com/support",
+  "icon": "./assets/icon.png"
+}

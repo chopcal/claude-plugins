@@ -1,0 +1,11 @@
+{
+  "name": "chopcal",
+  "version": "0.1.0",
+  "description": "Calorie and macro ranges for dishes from ChopCal, plus your food diary after sign-in. Estimate only.",
+  "mcpServers": {
+    "chopcal": {
+      "httpUrl": "https://chopcal.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
