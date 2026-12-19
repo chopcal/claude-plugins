@@ -23,13 +23,14 @@ ChopCal turns a meal into calorie and macro ranges and keeps a food diary. The c
 ## Save a meal
 
 1. Ask first: show the dishes and ranges you would save and ask "Save this to your ChopCal diary as lunch?" (use the right meal type: breakfast, lunch, dinner or snack).
-2. Only after the user says yes, call `log_meal` with `user_confirmed` set to true and exactly the dishes you showed. Never save from a guess, and never save a meal the user did not confirm.
+2. Only after the user says yes, call `log_meal` with `user_confirmed` set to true, `timezone` set to the user's time zone, and exactly the dishes you showed. If the meal was not just now, send `eaten_at` as the user's local date and time. Never save from a guess, and never save a meal the user did not confirm.
 3. ChopCal does not remove duplicates. If a save fails or you are unsure it worked, call `get_diary` for today before trying again, and tell the user what the diary already holds.
-4. Tell the user what was saved. The diary keeps the middle of each range.
+4. Call `get_diary` for the day the meal was eaten (`range` "today", plus `date` if that day is not today) and check that the meal appears once, under the right meal type. Then tell the user what was saved. The diary keeps the middle of each range.
 
 ## Read the diary
 
-- Call `get_diary` with `range` "today" or "week". Days are UTC, so a meal eaten late at night in Vietnam can show on the previous day; say so if a total looks off.
+- Call `get_diary` with `range` "today" or "week" and `timezone` set to the user's time zone, as an IANA name such as Asia/Ho_Chi_Minh. Use the same `timezone` when you save. Without it, days are UTC and a meal eaten early in the morning in Vietnam lands on the previous day.
+- If you do not know the user's time zone, ask which city they are in.
 - Report per-day totals as ranges. Do not add up a week into one exact number.
 
 ## Sign-in
