@@ -11,8 +11,17 @@ Estimate only. Not a substitute for professional guidance. ChopCal is a nutritio
 | `search_foods` | No | Calorie, protein, carb and fat ranges for one serving of a dish |
 | `daily_calories` | No | Daily calorie estimate for an adult |
 | `search_articles` | No | ChopCal nutrition articles |
+| `estimate_meal` | No | Adds up several dishes, by servings or grams |
 | `get_diary` | Yes | Your diary for today or the last 7 days |
 | `log_meal` | Yes | Saves one meal, only after you confirm it |
+
+## Skills
+
+| Skill | Ask for |
+|---|---|
+| `chopcal-food-diary` | "Lunch was pho bo and an iced tea, save it" |
+| `chopcal-week-review` | "How did I eat this week?" |
+| `chopcal-daily-target` | "How many calories a day?", "Does a burger still fit today?" |
 
 ## Claude Code
 
@@ -21,7 +30,7 @@ Estimate only. Not a substitute for professional guidance. ChopCal is a nutritio
 /plugin install chopcal@chopcal
 ```
 
-The three lookup tools work right away. For the diary tools, open `/mcp`, select ChopCal, and sign in on the chopcal.com page. Signing in uses OAuth; Claude never sees your ChopCal password.
+The lookup tools work right away. For the diary tools, open `/mcp`, select ChopCal, and sign in on the chopcal.com page. Signing in uses OAuth; Claude never sees your ChopCal password.
 
 To update: `/plugin marketplace update chopcal`, then `/plugin update chopcal@chopcal`.
 
